@@ -1,0 +1,28 @@
+app/routes/webhooks.orders.paid.tsx
+  s_19a7c0b3376705::t_999f99413b74d4 6,15-20
+  s_8359f2fa087056::t_c641e282440d1b 21-22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "21c5566a71c1a9bed46b5af2872515d2af28ba87",
+  "prompts": {},
+  "sessions": {
+    "s_19a7c0b3376705": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "170207ab-fb4a-4fed-ab15-596b62c2edf7",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Kyle Shepherd <kyleshepherd13@gmail.com>"
+    },
+    "s_8359f2fa087056": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "55d29d66-a36a-4787-8ce8-99d4dc55ee32",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Kyle Shepherd <kyleshepherd13@gmail.com>"
+    }
+  }
+}
