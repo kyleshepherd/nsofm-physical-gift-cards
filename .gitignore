@@ -31,3 +31,7 @@ database.sqlite
 .cursor/
 .gemini/
 .claude/
+
+# Local SQLite databases
+*.sqlite
+*.sqlite-journal
